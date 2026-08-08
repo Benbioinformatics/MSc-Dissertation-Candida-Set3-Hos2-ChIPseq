@@ -1,0 +1,17 @@
+Ubuntu 24.04.4 LTS
+SRA Toolkit 3.0.3 (prefetch, fasterq-dump)
+FastQC 0.11.9
+MultiQC 1.18
+Bowtie2 2.5.2
+SAMtools 1.19.2
+deepTools 3.5.4 (bamCoverage)
+MACS3 3.0.4
+BEDTools 2.31
+R 4.3.0
+IGV 2.16+ (for visualisation)
+Enrichr (web, Kuleshov et al. 2016)
+
+Reference genome: Candida albicans GCF_000182965.3 ASM18296v3 (assembly 22.1)
+Effective genome size for MACS3: 1.45e7
+MACS3 params: -g 1.45e7 -q 0.05 --nomodel --extsize 147 -f BAM
+bamCoverage: --normalizeUsing CPM --binSize 50

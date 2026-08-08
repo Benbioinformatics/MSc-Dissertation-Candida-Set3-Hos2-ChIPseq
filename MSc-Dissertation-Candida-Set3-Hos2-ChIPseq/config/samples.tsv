@@ -1,0 +1,9 @@
+regulator	sample_type	sra_accession	input_accession	growth_condition	read_type
+Set3	biological_replicate_1	SRR503449	SRR503448	yeast_phase	single_end_30bp
+Set3	biological_replicate_2	SRR503450	SRR503448	yeast_phase	single_end_32bp
+Set3	biological_replicate_3	SRR503451	SRR503448	yeast_phase	single_end_32bp
+Hos2	biological_replicate_1	SRR503456	SRR503455	yeast_phase	single_end_32bp
+Hos2	biological_replicate_2	SRR503457	SRR503455	yeast_phase	single_end_32bp
+# Inputs
+Set3	input_control	SRR503448	NA	yeast_phase	single_end_32bp
+Hos2	input_control	SRR503455	NA	yeast_phase	single_end_32bp
